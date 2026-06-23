@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Env — NEVER commit real keys
+.env
+
+# Docker / runtime
+uploads/
+*.csv.bak
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
